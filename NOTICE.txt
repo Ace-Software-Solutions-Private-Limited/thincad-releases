@@ -1,0 +1,10 @@
+Thin CAD — Proprietary Software Notice
+Copyright (c) 2026 Thin CAD. All rights reserved.
+
+This repository is used solely to distribute compiled release binaries,
+installers, and cryptographic checksums for Thin CAD.
+
+Thin CAD is closed-source, proprietary software. No license is granted to
+copy, modify, reverse-engineer, decompile, or redistribute the software
+except as expressly permitted by the applicable Thin CAD terms of service
+or end-user license agreement.

@@ -1,0 +1,11 @@
+# Release assets belong in GitHub Releases, not Git commits
+*.msi
+*.zip
+*.exe
+*.minisig
+SHA256SUMS.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
